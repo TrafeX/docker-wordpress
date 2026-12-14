@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Build arguments for OCI annotations
 ARG BUILD_DATE
