@@ -2,7 +2,7 @@
 
 Lightweight WordPress container with Nginx 1.30 & PHP-FPM 8.5 based on Alpine Linux.
 
-_WordPress version currently installed:_ **7.1.3**
+_WordPress version currently installed:_ **7.2**
 
 - Used in production for many sites, making it stable, tested and up-to-date
 - Optimized for 100 concurrent users

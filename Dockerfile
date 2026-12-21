@@ -66,8 +66,8 @@ WORKDIR /var/www/wp-content
 RUN chown -R nobody:nobody /var/www
 
 # WordPress
-ENV WORDPRESS_VERSION=7.1.3
-ENV WORDPRESS_SHA1=491a78c7676b15dffcc69130c6054b8f49228a91
+ENV WORDPRESS_VERSION=7.2
+ENV WORDPRESS_SHA1=c637150bf7f49be7027514ba96cc3ff5389caf40
 
 RUN mkdir -p /usr/src
 
